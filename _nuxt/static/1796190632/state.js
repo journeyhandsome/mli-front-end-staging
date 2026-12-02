@@ -1,0 +1,1 @@
+window.__NUXT__=(function(a,b){return {staticAssetsBase:"\u002F_nuxt\u002Fstatic\u002F1796190632",layout:"home",error:a,serverRendered:true,routePath:b,config:{axios:{baseURL:void 0},recaptcha_site_key:"6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI",_app:{basePath:b,assetsPath:"\u002F_nuxt\u002F",cdnURL:a},content:{dbHash:"37ebdf7d"}}}}(null,"\u002F"));
